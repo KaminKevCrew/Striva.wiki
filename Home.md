@@ -1,4 +1,4 @@
 Welcome to the Striva wiki!
 
-* [Schema]
+* [Schema](https://github.com/KaminKevCrew/Striva/wiki/Schema)
 * [Sample State]
