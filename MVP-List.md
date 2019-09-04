@@ -29,7 +29,7 @@
 * Add routes to workout stats list
 
 
-##**BONUS**
+## **BONUS**
 
 ## **1. Friends**
 * Add friends so users can look at the workouts their friends are doing in their feed
