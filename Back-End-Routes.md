@@ -1,6 +1,6 @@
 ## **Back End Routes**
 ### **HTML**
-* `GET`: Root page for StaticPagesController
+* `GET` : `/` Root page for StaticPagesController
 
 ### **API Namespace**
 #### **`Users`**
