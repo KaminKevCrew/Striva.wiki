@@ -1,3 +1,5 @@
+Striva is a web app that will help you keep track of your athletic pursuits!
+
 ## **MVP List**
 
 ### **1. User Auth**
