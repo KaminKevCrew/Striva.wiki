@@ -5,3 +5,4 @@ Welcome to the Striva wiki!
 * [Sample State](https://github.com/KaminKevCrew/Striva/wiki/Sample-State)
 * [Front End Routes](https://github.com/KaminKevCrew/Striva/wiki/Front-End-Routes)
 * [Back End Routes](https://github.com/KaminKevCrew/Striva/wiki/Back-End-Routes)
+* [Striva Home Page]
