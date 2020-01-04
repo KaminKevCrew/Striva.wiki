@@ -14,10 +14,10 @@ Striva is a web app that will help you keep track of your athletic pursuits!
 ### **3. Production README**
 * Help keep track of features added, and decisions being made
 
-### **4. Upload Activity**
+### **4. Upload Workout**
 * Have upload page to import coordinates for a workout
 
-### **5. Save Activity**
+### **5. Save Workout**
 * Save activity to profile 
 
 ### **6. Workout Feed** 
